@@ -21,17 +21,11 @@ A real-time multiplayer web application where players collaborate on a shared 10
 - **shadcn/ui** - UI components
 - **Lucide React** - Icons
 
-### Backend (Lovable Cloud / Supabase)
+### Backend 
 - **PostgreSQL** - Database for grid state and history
 - **Supabase Realtime** - WebSocket-based real-time synchronization
 - **Supabase Presence** - Online player tracking
 - **Row Level Security** - Data access control
-
-### AI Tools Used
-- **Lovable AI** - Code generation and development assistance
-- **Claude (Anthropic)** - AI-powered development through Lovable platform
-
-Note: This application was built using AI-assisted development through the Lovable platform, which leverages Claude AI for code generation and problem-solving.
 
 ## 📋 Requirements Met
 
@@ -97,13 +91,6 @@ npm install
 npm run dev
 ```
 
-### Environment Variables
-
-The application uses Lovable Cloud which automatically configures:
-- `VITE_SUPABASE_URL`
-- `VITE_SUPABASE_ANON_KEY`
-
-No manual configuration needed!
 
 ## 📱 How to Use
 
@@ -151,9 +138,8 @@ Each player receives:
 ## 🌐 Deployment
 
 The application can be deployed using:
-- Lovable's one-click deployment
 - Any static hosting service (Vercel, Netlify, etc.)
-- Backend automatically managed by Lovable Cloud
+- Supabase for backend and database management
 
 ## 🤝 Contributing
 
@@ -163,13 +149,7 @@ This project was created as a technical demonstration. Feel free to fork and mod
 
 MIT License - feel free to use this code for your own projects.
 
-## 🙏 Acknowledgments
+## Summary 
 
-- Built with [Lovable](https://lovable.dev) - AI-powered web development platform
-- UI components from [shadcn/ui](https://ui.shadcn.com)
-- Icons from [Lucide](https://lucide.dev)
-- Backend powered by [Supabase](https://supabase.com) via Lovable Cloud
+This project demonstrates real-time collaboration, database-driven synchronization, and modern web UI design, all built with cutting-edge tools in the React + Supabase ecosystem.
 
----
-
-**Note**: This application demonstrates modern web development practices including real-time collaboration, efficient state management, and beautiful UI design - all built with AI assistance through the Lovable platform.
